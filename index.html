@@ -462,6 +462,20 @@ const DATA = [
 {
 "g": "3A",
 "cat": "word",
+"t": "6(2) 간접화법 축약 연습 게임 (말톡)",
+"kind": "link",
+"src": "https://maltok-korean-3a26.purple-mule-7029.chatgpt.site",
+"sub": "말톡",
+"dur": "",
+"note": "연습 3단계(44문장) · 최종 게임(20문제)",
+"unit": 6,
+"seq": 0,
+"tag": "게임",
+"size": ""
+},
+{
+"g": "3A",
+"cat": "word",
 "t": "말하기 시험 연습 카드",
 "kind": "link",
 "src": "https://quizlet.com/kr/1192601265/3a-%EB%A7%90%ED%95%98%EA%B8%B0-%EC%8B%9C%ED%97%98-%EC%97%B0%EC%8A%B5-by-min-flash-cards/?i=4i5u6x&x=1qqt",
@@ -1237,7 +1251,7 @@ function cardHTML(it){
     body = `<div class="acts"><a class="btn primary" href="${esc(it.src)}" target="_blank" rel="noopener">📄 열기</a>
       <a class="btn" href="${esc(it.src)}" download>⤓ 내려받기</a>${it.size?`<span class="pill">${it.size}</span>`:""}</div>`;
   } else {
-    const icon = /youtu/.test(it.src) ? "▶" : /quizlet/.test(it.src) ? "🃏" : /wordwall/.test(it.src) ? "🎯" : "🔗";
+    const icon = /youtu/.test(it.src) ? "▶" : /quizlet/.test(it.src) ? "🃏" : /wordwall/.test(it.src) ? "🎯" : /maltok/.test(it.src) ? "🎮" : "🔗";
     body = `<div class="acts"><a class="btn primary" href="${esc(it.src)}" target="_blank" rel="noopener">${icon} 열기</a></div>`;
   }
   const meta = [it.sub, it.dur].filter(Boolean).map(x=>`<span class="pill">${esc(x)}</span>`).join("");
